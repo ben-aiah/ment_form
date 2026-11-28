@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Apply | DIGIHUB Tech Solutions Mentorship</title>
+  <meta name="description" content="Apply to the DIGIHUB Tech Solutions Mentorship programme: share your background, interests, and availability.">
+  <meta name="author" content="DIGIHUB Tech Solutions">
+  <link rel="icon" href="ment_favicon/digihub_favi.png">
+</head>
+<body>
+   <img width="200" height="150" src="ment_favicon/digihub_favi.png" style="display: flex;">
+
+  <header>
+    <h1>Digihub Tech Solutions Mentorship</h1>
+    <p>Application Form</p>
+  </header>
+
+  <main>
+    <p>Fields marked with <strong>*</strong> are required. We only ask for what we need to run the programme.</p>
+
+    <form action="/mentorship/apply" method="post">
+
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <p>
+          <label for="full-name">Full name *</label><br>
+          <input type="text" id="full-name" name="full_name" required minlength="2" maxlength="100" autocomplete="name">
+        </p>
+
+        <p>
+          <label for="email">Email address *</label><br>
+          <input type="email" id="email" name="email" required maxlength="254" autocomplete="email" aria-describedby="email-hint">
+          <br><small id="email-hint">We will send your application result here.</small>
+        </p>
+
+        <p>
+          <label for="phone">Phone number (optional)</label><br>
+          <input type="tel" id="phone" name="phone" maxlength="20" pattern="\+?[0-9 \-]{7,20}" autocomplete="tel" placeholder="+234 800 000 0000" aria-describedby="phone-hint">
+          <br><small id="phone-hint">Use digits, spaces, or hyphens, with an optional leading +.</small>
+        </p>
+
+        <p>
+          <label for="dob">Date of birth *</label><br>
+          <input type="date" id="dob" name="date_of_birth" required min="1950-01-01" max="2010-11-28" autocomplete="bday" aria-describedby="dob-hint">
+          <br><small id="dob-hint">Applicants must be at least 16 years old.</small>
+        </p>
+
+        <fieldset>
+          <legend>Gender (optional)</legend>
+          <p>
+            <input type="radio" id="gender-female" name="gender" value="female">
+            <label for="gender-female">Female</label>
+          </p>
+          <p>
+            <input type="radio" id="gender-male" name="gender" value="male">
+            <label for="gender-male">Male</label>
+          </p>
+          <p>
+            <input type="radio" id="gender-nonbinary" name="gender" value="non-binary">
+            <label for="gender-nonbinary">Non-binary</label>
+          </p>
+          <p>
+            <input type="radio" id="gender-undisclosed" name="gender" value="prefer-not-to-say" checked>
+            <label for="gender-undisclosed">Prefer not to say</label>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <fieldset>
+        <legend>Development Information</legend>
+
+        <p>
+          <label for="experience">Current experience level *</label><br>
+          <select id="experience" name="experience_level" required>
+            <option value="" selected disabled>Choose your level</option>
+            <option value="beginner">Beginner (just starting)</option>
+            <option value="basic">Basic (built small practice projects)</option>
+            <option value="intermediate">Intermediate (built several projects)</option>
+            <option value="advanced">Advanced (work or freelance experience)</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Areas of interest (select all that apply)</legend>
+          <p>
+            <input type="checkbox" id="interest-web" name="interests" value="web-development">
+            <label for="interest-web">Web development</label>
+          </p>
+          <p>
+            <input type="checkbox" id="interest-mobile" name="interests" value="mobile-apps">
+            <label for="interest-mobile">Mobile apps</label>
+          </p>
+          <p>
+            <input type="checkbox" id="interest-data" name="interests" value="data-ai">
+            <label for="interest-data">Data and AI</label>
+          </p>
+          <p>
+            <input type="checkbox" id="interest-security" name="interests" value="cybersecurity">
+            <label for="interest-security">Cybersecurity</label>
+          </p>
+          <p>
+            <input type="checkbox" id="interest-design" name="interests" value="ui-ux-design">
+            <label for="interest-design">UI/UX design</label>
+          </p>
+          <p>
+            <input type="checkbox" id="interest-cloud" name="interests" value="cloud-devops">
+            <label for="interest-cloud">Cloud and DevOps</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred learning track *</legend>
+          <p>
+            <input type="radio" id="track-frontend" name="learning_track" value="frontend" required>
+            <label for="track-frontend">Front-end development</label>
+          </p>
+          <p>
+            <input type="radio" id="track-backend" name="learning_track" value="backend">
+            <label for="track-backend">Back-end development</label>
+          </p>
+          <p>
+            <input type="radio" id="track-fullstack" name="learning_track" value="full-stack">
+            <label for="track-fullstack">Full-stack development</label>
+          </p>
+          <p>
+            <input type="radio" id="track-data" name="learning_track" value="data-ai">
+            <label for="track-data">Data and AI</label>
+          </p>
+          <p>
+            <input type="radio" id="track-design" name="learning_track" value="ui-ux-design">
+            <label for="track-design">UI/UX design</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="github">GitHub profile URL (optional)</label><br>
+          <input type="url" id="github" name="github_url" maxlength="200" pattern="https://github\.com/[A-Za-z0-9\-]+/?" placeholder="https://github.com/your-username" aria-describedby="github-hint">
+          <br><small id="github-hint">Leave blank if you do not have one yet.</small>
+        </p>
+
+        <p>
+          <label for="motivation">Why do you want to join this mentorship? *</label><br>
+          <textarea id="motivation" name="motivation" rows="6" cols="50" required minlength="50" maxlength="800" aria-describedby="motivation-hint"></textarea>
+          <br><small id="motivation-hint">Between 50 and 800 characters.</small>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Availability</legend>
+
+        <fieldset>
+          <legend>When are you usually available for sessions? *</legend>
+          <p>
+            <input type="radio" id="avail-weekday-evenings" name="availability" value="weekday-evenings" required>
+            <label for="avail-weekday-evenings">Weekday evenings</label>
+          </p>
+          <p>
+            <input type="radio" id="avail-weekends" name="availability" value="weekends">
+            <label for="avail-weekends">Weekends</label>
+          </p>
+          <p>
+            <input type="radio" id="avail-flexible" name="availability" value="flexible">
+            <label for="avail-flexible">Flexible</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="hours">Hours per week you can commit *</label><br>
+          <input type="number" id="hours" name="hours_per_week" required min="1" max="40" step="1" value="5">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Mentorship Agreement</legend>
+        <p>Rules to follow:</p>
+        <ol>
+          <li>Have regular access to a working Laptop.</li>
+          <li>Do the assigned work.</li>
+          <li>Meet the given deadlines.</li>
+          <li>Stay ACTIVE!!</li>
+        </ol>
+        <p>
+          <input type="checkbox" id="agree" name="agree_rules" value="agreed" required>
+          <label for="agree">I have read and agree to the mentorship rules *</label>
+        </p>
+
+        <p>Oya!...dey wif Me!!</p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Submit Application</button>
+        <button type="reset">Reset</button>
+      </p>
+
+    </form>
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 Digihub Tech Solutions. All rights reserved.</small></p>
+  </footer>
+
+</body>
+</html>
